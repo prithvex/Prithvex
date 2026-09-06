@@ -1,5 +1,5 @@
-# 👋 Hey, I'm Prithviraj Manoj Shinde
-<img align="center" width="400" src="ascii-art-text.png" alt="Name Image">
+# 👋 Hey, I'm Prithvii 
+<img align="center" width="300" src="ascii-art-text.png" alt="Name Image">
 
 **Go Backend Developer · AI Engineer · C++ DSA/CP**
 
@@ -8,27 +8,8 @@
 ---
 
 <!-- IMAGE ON THE LEFT -->
-<img align="center" width="100%" src="pixel.png" alt="Profile Image">
+<img align="center" width="100%" src="spiderman.gif" alt="Profile Image">
 
-<!-- TERMINAL ON THE RIGHT -->
-### `~/profile`
-
-### Competitive Programming
-
-- **LeetCode** · [Profile]((https://leetcode.com/u/prithvex7/))
-- **Codeforces** · [Profile](https://codeforces.com/)
-- **CodeChef** · [Profile](https://www.codechef.com/)
-- **AtCoder** · [Profile](https://atcoder.jp/)
-- **GeeksforGeeks** · [Profile](https://www.geeksforgeeks.org/)
-
----
-
-### Connect
-
-- **GitHub** · [@YOUR_USERNAME](https://github.com/)
-- **LinkedIn** · [Profile](https://www.linkedin.com/)
-
----
 
 ### Currently
 
