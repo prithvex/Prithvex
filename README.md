@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Prithvii 
+# 👋 Hey, I'm Prithviraj
 <img align="center" width="300" src="ascii-art-text.png" alt="Name Image">
 
 **Go Backend Developer · AI Engineer · C++ DSA/CP**
