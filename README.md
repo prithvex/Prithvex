@@ -1,5 +1,7 @@
 # 👋 Hey, I'm Prithviraj
-<img align="center" width="300" src="ascii-art-text.png" alt="Name Image">
+<img align="center" width="300" src="ascii-art-text.png" alt="Prithvex" >
+
+ CTRL+SHIFT+RUN : https://terminal-portfolio-roan-one.vercel.app
 
 **Backend Developer · AI Engineer · C++ DSA/CP**
 
